@@ -115,6 +115,16 @@ CURRENT FOCUS
     </td>
   </tr>
   <tr>
+    <td><strong>Frontend frameworks</strong><br/><sub>Web interfaces and project dashboards</sub></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs&amp;theme=dark" />
+        <img alt="React, Next.js" src="https://skillicons.dev/icons?i=react,nextjs&amp;theme=light" />
+      </picture>
+      <br/><sub>React · Next.js</sub>
+    </td>
+  </tr>
+  <tr>
     <td><strong>AI &amp; machine learning</strong><br/><sub>Training, retrieval and inference</sub></td>
     <td>
       <picture>
