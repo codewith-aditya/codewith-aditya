@@ -1,11 +1,21 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-hero-night.svg">
-    <img src="./profile-hero.svg" width="100%" alt="Aditya Wakharkar · Nanded, India. A radio telescope above a river valley.">
+    <img src="./profile-hero.svg" width="100%" alt="Aditya Wakharkar. A radio telescope above a river valley.">
   </picture>
 </p>
 
-I’m **Aditya Wakharkar**, founder of [Tantra AI Labs](https://tantra-ai-labs.com/) and creator of [Tavilyd](https://github.com/codewith-aditya/Tavilyd). I used to operate industrial waterjet robots. Now I build open-source search engines and train language models.
+<h2>
+  <a href="https://tantra-ai-labs.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/tantra-night.svg">
+      <img src="./assets/tantra.svg" width="34" height="34" alt="">
+    </picture>
+    <strong>Tantra AI Labs</strong>
+  </a>
+</h2>
+
+I’m **Aditya Wakharkar**, founder of the lab and creator of [Tavilyd](https://github.com/codewith-aditya/Tavilyd). I used to operate industrial waterjet robots. Now I build open-source search engines and train language models.
 
 [Portfolio](https://codewith-aditya.pages.dev/) · [Lab notes](https://tantra-ai-labs.com/blog/) · [Hugging Face](https://huggingface.co/adityawakharkar) · [Email](mailto:adityawakharkar99@gmail.com)
 
@@ -27,15 +37,17 @@ I built Tavilyd to give AI agents **web search they can replay**. It’s a self-
 ## <img src="./assets/projects.svg" width="28" alt=""> More open source
 
 - **[MetaSearchEngine](https://github.com/codewith-aditya/MetaSearchEngine)** searches multiple engines with one Go binary and one YAML file.
-- **[Atlas Dots](https://github.com/codewith-aditya/atlas-dots)** gives agents persistent memory, scheduled routines, a browser and a terminal.
+- **[Knowledge Distillation](https://github.com/codewith-aditya/knowledge-distillation)** generates, grades and saves reasoning examples for model training.
 - **[Astra Moderation](https://github.com/codewith-aditya/astra-moderation)** checks images and video against each tenant’s rules using a vision model.
-- **[Metaphor Bridge](https://github.com/codewith-aditya/metaphor-bridge)** streams Metaphor responses through a local OpenAI-compatible API.
+- **[AstraGPT](https://github.com/codewith-aditya/AstraGPT-7B)** pairs a PyTorch transformer with a custom BPE tokenizer. [7B model](https://huggingface.co/tantra-ai-labs/AstraGPT-7B) · [1B preset](https://github.com/codewith-aditya/AstraGPT-7B/blob/0b2430cc42b6ffa7a24731fb1b12b8dd0e45431b/AstraGPT-7B-scratch/model/config.py#L116-L123)
 
 ## <img src="./assets/notes.svg" width="28" alt=""> Research notes
 
 **Do both rankers pick the same pages?** Tavilyd falls back to BM25 when the GPU cross-encoder is unavailable. [This test](https://github.com/codewith-aditya/Tavilyd/blob/be517c403745e10be3d14e0ea0950ea1b3a30017/internal/api/ranking_visibility_test.go#L252-L324) compares both rankings on the same set of pages.
 
-**What fits on two RTX 4090s?** [AstraGPT-7B](https://github.com/codewith-aditya/AstraGPT-7B) is my decoder-only transformer with a custom BPE tokenizer. I wrote up the [LoRA settings, batch sizes and tradeoffs](https://tantra-ai-labs.com/blog/training-astragpt-7b-recipe/).
+**What changes at 1B?** The [AstraGPT-1B configuration](https://github.com/codewith-aditya/AstraGPT-7B/blob/0b2430cc42b6ffa7a24731fb1b12b8dd0e45431b/AstraGPT-7B-scratch/model/config.py#L116-L123) uses 22 layers, 16 attention heads and 8 key/value heads. The [architecture notes](https://github.com/codewith-aditya/AstraGPT-7B/blob/0b2430cc42b6ffa7a24731fb1b12b8dd0e45431b/AstraGPT-7B-scratch/ARCHITECTURE.md) explain how groups of query heads share keys and values.
+
+**What fits on two RTX 4090s?** I documented [AstraGPT-7B’s architecture and limitations](https://tantra-ai-labs.com/research/astragpt-7b/) and wrote up the [LoRA settings, batch sizes and tradeoffs](https://tantra-ai-labs.com/blog/training-astragpt-7b-recipe/).
 
 **Which training examples are worth keeping?** In [Knowledge Distillation](https://github.com/codewith-aditya/knowledge-distillation), one model writes questions and grades another model’s answers. I keep [the reasoning traces](https://tantra-ai-labs.com/blog/reasoning-trace-is-the-dataset/) alongside the scores.
 
@@ -46,11 +58,11 @@ I built Tavilyd to give AI agents **web search they can replay**. It’s a self-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-night.svg">
-    <img width="378" src="./assets/code.svg" alt="Backend — Go, Python, FastAPI, Bash. Frontend — TypeScript, React, Next.js. Models — PyTorch, TensorFlow, Hugging Face.">
+    <img width="394" src="./assets/code.svg" alt="Backend — Go, Python, Node.js. Frontend — TypeScript, React, Next.js, HTML, CSS. Models — PyTorch, TensorFlow, Hugging Face, Transformers.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-night.svg">
-    <img width="378" src="./assets/systems.svg" alt="Deployment — Docker, Linux, Git, GitHub Actions. Infrastructure — Redis, PostgreSQL, NGINX, Cloudflare. Hardware — C++, Arduino, ESP32.">
+    <img width="394" src="./assets/systems.svg" alt="Deployment — Docker, Linux, Git, GitHub Actions, vLLM, SGLang. Infrastructure — Redis, PostgreSQL, Nginx, Cloudflare, Vercel, Netlify. Hardware — C++, Arduino, ESP32, Electronics Hobby Kits.">
   </picture>
 </p>
 
@@ -66,5 +78,16 @@ I put my electronics and robotics background to work on **Atlas AgriSense**, a s
 </p>
 
 Last 31 days · [Contribution history](https://github.com/codewith-aditya?tab=overview) · [Repositories](https://github.com/codewith-aditya?tab=repositories) · [Achievements](https://github.com/codewith-aditya?tab=achievements)
+
+## Contact
+
+<p>
+  <a href="https://www.instagram.com/codeby_aditya"><img src="./instagram.png" width="32" height="32" alt="Instagram"></a>&nbsp;&nbsp;
+  <a href="https://huggingface.co/adityawakharkar"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="32" height="32" alt="Hugging Face"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/aditya-wakharkar-29ab10321/"><img src="./linkedin.png" width="32" height="32" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://x.com/Drskelton12"><img src="./twitter.png" width="32" height="32" alt="Twitter / X"></a>&nbsp;&nbsp;
+  <a href="https://github.com/codewith-aditya"><img src="./github.png" width="32" height="32" alt="GitHub"></a>&nbsp;&nbsp;
+  <a href="mailto:adityawakharkar99@gmail.com"><img src="./gmail.png" width="32" height="32" alt="Email Aditya Wakharkar"></a>
+</p>
 
 Have a search query that gives your agent trouble? [Send me a reproducible example](mailto:adityawakharkar99@gmail.com) or [open a Tavilyd issue](https://github.com/codewith-aditya/Tavilyd/issues).
